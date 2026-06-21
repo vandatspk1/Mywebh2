@@ -1,0 +1,61 @@
+/* pricing.css - styles specific to pricing page (copied from styles.css) */
+
+/* ==== Global / Reset styles - applies to all elements ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==== Body / Page background & typography ==== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #eef2f5;
+}
+
+/* Header (same as index) */
+header {
+    background: linear-gradient(135deg, #001a4d 0%, #2b69c6 100%);
+    color: white;
+    padding: 18px 0 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 4px solid rgba(255,107,53,0.95);
+}
+
+.header-top { display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:0 auto; padding:0 20px; }
+.logo-section { display:flex; align-items:center; gap:15px; }
+.logo-icon { display:inline-flex; align-items:center; justify-content:center; width:88px; height:88px; font-size:36px; font-weight:900; color:#ffffff; background:linear-gradient(135deg,#2b86ff 0%,#0b4fa3 100%); border-radius:12px; box-shadow:0 12px 30px rgba(11,79,163,0.25), inset 0 -8px 18px rgba(0,0,0,0.25); text-shadow:0 6px 18px rgba(0,0,0,0.35); position:relative; border:3px solid rgba(255,255,255,0.06); transition:transform 0.18s ease, box-shadow 0.18s ease; }
+.logo-text h1 { font-size:32px; margin:0; font-weight:800; text-transform:uppercase; letter-spacing:1px; }
+
+/* Pricing specific styles */
+.pricing { padding: 60px 20px; }
+.pricing-container { max-width:1200px; margin:0 auto; text-align:center; }
+.pricing-intro { color:#33475b; margin-bottom:24px; }
+.pricing-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; align-items:stretch; }
+.pricing-card { background:#fff; padding:22px; border-radius:12px; box-shadow:0 8px 26px rgba(11,79,163,0.06); display:flex; flex-direction:column; justify-content:space-between; }
+.pricing-card.highlight { border:2px solid #ff6b35; transform:translateY(-6px); box-shadow:0 18px 44px rgba(255,107,53,0.12); }
+.price-header h3 { margin:0 0 8px 0; color:#001a4d; }
+.price { font-size:28px; font-weight:800; color:#ff6b35; }
+.price-list { list-style:none; margin:16px 0 22px 0; padding-left:0; color:#555; }
+.price-list li { padding:6px 0; }
+.price-cta { display:inline-block; background:#001a4d; color:#fff; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:700; }
+
+/* Billing/invoice styles (for print and detailed bill view) */
+.pricing-bill { max-width:900px; margin:24px auto; background:#fff; border-radius:10px; padding:24px; box-shadow:0 12px 30px rgba(11,79,163,0.06); }
+.invoice-header { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:18px; }
+.invoice-logo { display:flex; align-items:center; gap:12px; }
+.invoice-logo .logo-icon { width:64px; height:64px; font-size:22px; }
+.invoice-meta { text-align:right; color:#33475b; }
+.invoice-table { width:100%; border-collapse:collapse; margin-top:8px; }
+.invoice-table th, .invoice-table td { padding:12px 10px; border-bottom:1px solid #eef2f5; text-align:left; }
+.invoice-table th { background:transparent; color:#001a4d; font-weight:700; }
+.invoice-table tfoot td { font-weight:800; font-size:18px; border-top:2px solid #e6edf7; }
+.invoice-note { margin-top:12px; color:#556677; font-size:14px; }
+.print-btn { display:inline-block; background:#ff6b35; color:#fff; padding:8px 14px; border-radius:8px; text-decoration:none; font-weight:700; box-shadow:0 8px 20px rgba(255,107,53,0.12); }
+
+@media print { nav, .chat-widgets, .header-cta, footer { display:none !important; } body { background:#fff; } .pricing-bill { box-shadow:none; border-radius:0; margin:0; padding:0; } }
